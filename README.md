@@ -47,7 +47,7 @@ Hammaddeden sevkiyata kadar her parçanın geçmişini kayıt altına alan fabri
 
 `ASP.NET Core MVC` `EF Core` `SQLite` `SSE` `.NET MAUI` `Docker` `GitHub Actions` `xUnit`
 
-### 🗺️ [Arıza Takip](https://github.com/furkantr1923/CorumgazArizaTakip) · Harita tabanlı doğal gaz arıza bildirim ve ekip yönetimi
+### 🗺️ [Arıza Takip](https://github.com/furkantr1923/ariza-takip) · Harita tabanlı doğal gaz arıza bildirim ve ekip yönetimi
 - 📍 Haritadan konum seçerek arıza bildirimi, takip kodu ile sorgulama
 - 🚐 Mesafe ve iş yüküne göre en uygun ekibin **otomatik atanması**
 - 🚗 Ekipten arızaya gerçek yol rotası, km ve tahmini süre
